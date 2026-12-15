@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 
 # Base Image
-FROM ghcr.io/ublue-os/bluefin-dx:stable@sha256:d9e92b426061f8290838fd8ea49058596ccd3ecde852495ab755fea41545e8fe
+FROM ghcr.io/ublue-os/bluefin-dx:stable@sha256:9713a3b4d14b5f2d9da25429f9c73abd8c0a73aa059708061fc69a43d9678e34
 
 ### MODIFICATIONS
 ## make modifications desired in your image and install packages by modifying the build.sh script
